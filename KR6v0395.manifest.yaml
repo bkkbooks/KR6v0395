@@ -1,0 +1,612 @@
+canonical_identifier: bkk:krp/KR6v0395/v1
+canonical_location: https://kanripo.org/bkk/KR6v0395/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 歸元鏡
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B18/B18n0097.xml
+    old_id: B18n0097
+  edition:
+    short: bkk
+editions:
+- short: 補編
+  label: 補編
+  source_xml_id: wit.orig
+- short: B
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0395_000.yaml, hash: 'sha256:7e7477e16aaf53d2104a6348c9325cfce3542eff8251e4eeace3936c5629f7d1'}
+  - {seq: 1, filename: KR6v0395_001.yaml, hash: 'sha256:31a3dc1b3fd7c21150e428c8a82731c0a088141b73183ab5efca32c625501d9a'}
+  - {seq: 2, filename: KR6v0395_002.yaml, hash: 'sha256:e2917aaa30eb8b86d17f77787ab56b54722503162da55fcd32af24ce7d478c70'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0395_000.markers.yaml, hash: 'sha256:b6e2335a0defc665f5581c996f513fcf491e2d0f28f3d8dcc7a7c9ebb0b0929e'}
+  - {seq: 1, role: markers, filename: assets/KR6v0395_001.markers.yaml, hash: 'sha256:f6f4546bb71ec63ef49571153988ef9922129d8ad4d2c1438e2ffdec2351c8c3'}
+  - {seq: 2, role: markers, filename: assets/KR6v0395_002.markers.yaml, hash: 'sha256:70218b384a0197ef71e07f07d7da0bb3a079ce6584148d95067dfad6286c105e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0395_B_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0395_B_000-mulu-2
+    span:
+    - front
+    - 0
+    - 0
+  label: 嚴而和序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0395_B_000-mulu-3
+    span:
+    - front
+    - 278
+    - 278
+  label: 孟良胤序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0395_B_000-mulu-4
+    span:
+    - front
+    - 592
+    - 592
+  label: 規約
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0395_B_000-mulu-5
+    span:
+    - front
+    - 1182
+    - 1182
+  label: 目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0395_B_000-mulu-6
+    span:
+    - front
+    - 1550
+    - 1550
+  label: 圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 22576
+  label: 異方便淨土傳燈歸元鏡三祖實錄卷之上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-1
+    span:
+    - body
+    - 18
+    - 18
+  label: 傳燈總敘分第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-2
+    span:
+    - body
+    - 256
+    - 256
+  label: 方便歸元分第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-3
+    span:
+    - body
+    - 2461
+    - 2461
+  label: 受囑傳燈分第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-4
+    span:
+    - body
+    - 3670
+    - 3670
+  label: 諸天護法分第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-5
+    span:
+    - body
+    - 3960
+    - 3960
+  label: 殿開神運分第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-6
+    span:
+    - body
+    - 4621
+    - 4621
+  label: 羣賢結社分第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-7
+    span:
+    - body
+    - 6274
+    - 6274
+  label: 真主驅魔分第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-8
+    span:
+    - body
+    - 8105
+    - 8105
+  label: 訪賢自屈分第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-9
+    span:
+    - body
+    - 9051
+    - 9051
+  label: 奉旨汰僧分第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-10
+    span:
+    - body
+    - 10467
+    - 10467
+  label: 發願受囑分第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-11
+    span:
+    - body
+    - 11296
+    - 11296
+  label: 夢驗佳祥分第十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-12
+    span:
+    - body
+    - 11941
+    - 11941
+  label: 湖舟放生分第十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-13
+    span:
+    - body
+    - 13691
+    - 13691
+  label: 公庭鞫認分第十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-14
+    span:
+    - body
+    - 14965
+    - 14965
+  label: 腸斷聞音分第十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-15
+    span:
+    - body
+    - 15513
+    - 15513
+  label: 仁賢臨難分第十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-16
+    span:
+    - body
+    - 16460
+    - 16460
+  label: 恩沾蠲釋分第十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-17
+    span:
+    - body
+    - 17174
+    - 17174
+  label: 割恩雲水分第十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-18
+    span:
+    - body
+    - 18028
+    - 18028
+  label: 千里瞻風分第十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-19
+    span:
+    - body
+    - 18965
+    - 18965
+  label: 指迷護法分第十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-20
+    span:
+    - body
+    - 19952
+    - 19952
+  label: 拈鬮灌露分第二十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-21
+    span:
+    - body
+    - 20711
+    - 20711
+  label: 開權顯實分第二十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0395_B_001-mulu-22
+    span:
+    - body
+    - 21962
+    - 21962
+  label: 卷上總評
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-juan-start
+    span:
+    - body
+    - 0
+    - 23868
+  label: 異方便淨土傳燈歸元鏡三祖實錄卷之下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 懲奸禮祖分第二十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-2
+    span:
+    - body
+    - 1246
+    - 1246
+  label: 魂遊地獄分第二十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-3
+    span:
+    - body
+    - 2305
+    - 2305
+  label: 回陽覓道分第二十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-4
+    span:
+    - body
+    - 3154
+    - 3154
+  label: 道傳海外分第二十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-5
+    span:
+    - body
+    - 3854
+    - 3854
+  label: 遺囑傅燈分第二十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-6
+    span:
+    - body
+    - 4498
+    - 4498
+  label: 暗垂接引分第二十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-7
+    span:
+    - body
+    - 4786
+    - 4786
+  label: 逗機發愿分第二十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-8
+    span:
+    - body
+    - 5692
+    - 5692
+  label: 七筆勾塵分第二十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-9
+    span:
+    - body
+    - 7131
+    - 7131
+  label: 護法搜山分第三十
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-10
+    span:
+    - body
+    - 7971
+    - 7971
+  label: 東昌發悟分第三十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-11
+    span:
+    - body
+    - 8988
+    - 8988
+  label: 衣鉢還元分第三十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-12
+    span:
+    - body
+    - 9746
+    - 9746
+  label: 病魔雙困分第三十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-13
+    span:
+    - body
+    - 11100
+    - 11100
+  label: 庵主談經分第三十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-14
+    span:
+    - body
+    - 12149
+    - 12149
+  label: 恩沾化雨分第三十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-15
+    span:
+    - body
+    - 13393
+    - 13393
+  label: 請建朱橋分第三十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-16
+    span:
+    - body
+    - 14166
+    - 14166
+  label: 潮神請旨分第三十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-17
+    span:
+    - body
+    - 15102
+    - 15102
+  label: 竹窗垂範分第三十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-18
+    span:
+    - body
+    - 16310
+    - 16310
+  label: 普濟幽魂分第三十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-19
+    span:
+    - body
+    - 17703
+    - 17703
+  label: 頒囑西行分第四十
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-20
+    span:
+    - body
+    - 18502
+    - 18502
+  label: 彌陀接引分第四十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-21
+    span:
+    - body
+    - 19069
+    - 19069
+  label: 同生安養分第四十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-22
+    span:
+    - body
+    - 19996
+    - 19996
+  label: 卷下總評
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-23
+    span:
+    - body
+    - 20589
+    - 20589
+  label: 戲劇融通
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-24
+    span:
+    - body
+    - 21069
+    - 21069
+  label: 問答因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-25
+    span:
+    - body
+    - 21972
+    - 21972
+  label: 客問決疑
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-26
+    span:
+    - body
+    - 22752
+    - 22752
+  label: 跋
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-27
+    span:
+    - body
+    - 22752
+    - 22752
+  label: 原跋
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0395_B_002-mulu-28
+    span:
+    - body
+    - 23340
+    - 23340
+  label: 丁立誠跋
+  type: mulu
+  level: 1
+hash: sha256:4f6a8b9b97548541e61f10001a2f2b9460c94566cc7e95f6f8c76dce254f56d8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
