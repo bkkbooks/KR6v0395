@@ -1,7 +1,7 @@
 canonical_identifier: bkk:krp/KR6v0395/bkk/v1/markers/0
 seq: 0
 markers:
-  front:
+  body:
   - {type: page-break, offset: 0, content: '', id: KR6v0395_B_000-0227b, ed: B, 'n': 0227b, source_xml_id: B18.0097.0227b}
   - {type: line-break, offset: 0, content: '', id: KR6v0395_B_000-0227b01, ed: B, 'n': 0227b01}
   - {type: line-break, offset: 0, content: '', id: KR6v0395_B_000-0227b02, ed: B, 'n': 0227b02}
@@ -962,6 +962,5 @@ markers:
   - {type: line-break, offset: 1550, content: '', id: KR6v0395_B_000-0252a09, ed: B, 'n': 0252a09}
   - {type: line-break, offset: 1550, content: '', id: KR6v0395_B_000-0252a10, ed: B, 'n': 0252a10}
   - {type: line-break, offset: 1550, content: '', id: KR6v0395_B_000-0252a11, ed: B, 'n': 0252a11}
-  body: []
   back: []
-hash: sha256:123c400f60b8fe312e7eaa5a14c480b7474c63c19a366ab404c0342a8ee73820
+hash: sha256:8a092dcc0e3c08814ca09ff6bc09cbda130337f8b3f7a4c7d1d3cf52d78631f8
